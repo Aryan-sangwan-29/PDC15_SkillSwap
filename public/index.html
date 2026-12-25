@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkillSwap — Peer-to-Peer Skill Exchange</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css" />
+  <script src="/socket.io/socket.io.js"></script>
+</head>
+<body>
+  <div class="ambient-layer" aria-hidden="true">
+    <div class="mesh-blob blob-cyan"></div>
+    <div class="mesh-blob blob-violet"></div>
+    <div class="mesh-blob blob-mint"></div>
+    <div class="ambient-scan"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#/" class="brand" data-route="/">
+        <span class="brand-mark">SS</span>
+        <span class="brand-text">SkillSwap</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#/" data-route="/">Home</a>
+        <a href="#/dashboard" data-route="/dashboard">Dashboard</a>
+        <a href="#/explore" data-route="/explore">Explore</a>
+        <a href="#/requests" data-route="/requests">Requests</a>
+        <a href="#/profile" data-route="/profile">Profile</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggle" class="btn btn-ghost btn-sm" type="button" title="Switch Theme">Mode</button>
+        <span id="authActions"></span>
+      </div>
+    </div>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#/" class="brand">
+          <span class="brand-mark">SS</span>
+          <span class="brand-text">SkillSwap</span>
+        </a>
+        <p class="muted footer-copy">Mutual skill exchange with skill cards, locked phone privacy until acceptance, WebRTC rooms, synced timers, and shared notes.</p>
+      </div>
+      <div class="footer-links">
+        <span class="footer-title">Pages</span>
+        <a href="#/dashboard">Dashboard</a>
+        <a href="#/explore">Explore</a>
+        <a href="#/requests">Requests</a>
+        <a href="#/profile">Profile</a>
+      </div>
+      <div class="footer-links">
+        <span class="footer-title">Guarantees</span>
+        <span class="muted">Zero-fee barter</span>
+        <span class="muted">Mutual phone unlock</span>
+        <span class="muted">Live notes &amp; uploads</span>
+      </div>
+    </div>
+    <div class="container footer-base">
+      <span>PDC15_SkillSwap</span>
+      <span>Node.js • SQLite • Socket.io • WebRTC</span>
+    </div>
+  </footer>
+
+  <div id="modalBackdrop" class="modal-backdrop hidden">
+    <div class="modal-card" id="modalBody"></div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
