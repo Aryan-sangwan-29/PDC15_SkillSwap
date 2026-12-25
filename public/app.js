@@ -108,7 +108,7 @@ async function render() {
   const route = getRoute();
   setActiveNav(route);
 
-  try { state.user = (await api('/api/me')).user; } catch { state.user = null; }
+  state.user = null; fetch('/api/auth/logout', { method: 'POST' }).catch(() => {});
   updateAuthHeader();
 
   const app = $('app');
