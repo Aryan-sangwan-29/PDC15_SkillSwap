@@ -17,7 +17,7 @@ In real life, three major roadblocks get in the way:
 
 ## 2. Live Deployment (Vercel)
 
-- **Live Link:** https://pdc15-skillswap.vercel.app *(replace with your final deployed URL)*
+- **Live Link:** https://pdc-15-skill-swap-gm4q.vercel.app/
 
 ---
 
